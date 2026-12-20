@@ -49,7 +49,7 @@ def report_user(user_id, reason=90097, delay=5):
             "https://www.tiktok.com/api/report/",
             params=params,
             headers=headers,
-            proxies={"http": "http://175.138.75.83:8080", "https": "https://89.124.11.10:443" }
+            proxies={"http": "http://p.webshare.io:9999", "https": none }
         )
         print(f"{Fore.GREEN}[+] Reported {Fore.WHITE}@{user_id} {Fore.GREEN}| Status: {response.status_code}")
         time.sleep(delay)
